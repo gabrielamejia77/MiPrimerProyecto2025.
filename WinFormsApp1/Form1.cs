@@ -6,5 +6,15 @@ namespace WinFormsApp1
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Message.Show("Hola, mundo");
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Message.Show("Adios mundo");
+        }
     }
 }
