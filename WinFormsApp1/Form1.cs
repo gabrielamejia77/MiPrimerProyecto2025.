@@ -9,12 +9,12 @@ namespace WinFormsApp1
 
         private void button1_Click(object sender, EventArgs e)
         {
-            Message.Show("Hola, mundo");
+            MessageBox.Show("Hola, mundo");
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            Message.Show("Adios mundo");
+            MessageBox.Show("Adios mundo");
         }
     }
 }
